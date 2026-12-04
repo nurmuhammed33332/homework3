@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6fa">
+  <title>Добавить товар</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">Каталог</p>
+    <h1>Добавить товар</h1>
+    <p class="intro">Заполните данные — после отправки появится ответ сервера.</p>
+
+    <form id="product-form">
+      <div class="field">
+        <label for="title">Название товара</label>
+        <input id="title" name="title" type="text" placeholder="Например, Наушники" required>
+      </div>
+
+      <div class="field">
+        <label for="price">Цена</label>
+        <input id="price" name="price" type="number" min="0" step="0.01" placeholder="100" required>
+        <p class="hint">Укажите цену числом.</p>
+      </div>
+
+      <div class="field">
+        <label for="description">Описание товара</label>
+        <textarea id="description" name="description" placeholder="Коротко расскажите о товаре" required></textarea>
+      </div>
+
+      <button id="submit-button" type="submit">Добавить товар</button>
+    </form>
+    <div id="result" role="status" aria-live="polite"></div>
+  </main>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
